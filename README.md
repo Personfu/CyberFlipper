@@ -4,6 +4,10 @@ Developer-focused Flipper Zero lab content for SD-card organization, BadUSB trai
 
 CyberFlipper is maintained for practical builders: people who want clean file layouts, readable payloads, repeatable tests, and documentation that can survive public review.
 
+## CVE remediation
+
+Use the [offline patch triage tools](tools/patch_triage/README.md) and [PAN-OS patch runbook](docs/advisories/CVE-2026-0342.md). A BadUSB training script is not a vulnerability test, vendor patch, or remediation receipt. Existing lab material is separate from the daily, non-executable remediation queue.
+
 ## Repository Focus
 
 | Area | Purpose |
