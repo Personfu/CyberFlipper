@@ -1,0 +1,5 @@
+asset_id,product,running_version,active_saml
+lab_firewall_a,PAN-OS,12.1.11-h1,yes
+lab_firewall_b,PAN-OS,11.2.16,unknown
+lab_panorama,Panorama,11.2.13-h7,yes
+lab_cloud,Cloud NGFW,,unknown
